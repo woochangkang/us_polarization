@@ -163,4 +163,7 @@
     });
   document.getElementById("table").innerHTML = html + "</tbody>";
   document.getElementById("updated").textContent = window.POLAR.updated;
+  const [y, m, d] = window.POLAR.updated.split("-").map(Number), asof = `${y}년 ${m}월 ${d}일 기준`;
+  document.getElementById("asof").innerHTML = `<b>${asof}</b> Voteview 자료`;
+  document.getElementById("asof2").textContent = asof;
 })();

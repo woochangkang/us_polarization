@@ -108,3 +108,9 @@ th:first-child, td:first-child { text-align: left; }
 .notes code { font-size: 0.8125rem; }
 .cite { border-top: 1px solid var(--grid); padding-top: 12px; }
 a { color: var(--dem); }
+
+/* 허브로 돌아가는 줄과 기준일. 정본은 projects/US_Congress/site_common/u-common.css 1번과 2번 */
+.u-hub { font-size: 13px; line-height: 1.4; padding: 5px 16px; background: var(--grid); color: var(--text-secondary); }
+.u-hub a { color: inherit; text-decoration: none; } .u-hub a:hover { text-decoration: underline; }
+.u-hub > * { display: block; max-width: 928px; margin: 0 auto; }
+.u-asof { font-size: 15px; color: var(--text-secondary); margin: 0 0 12px; } .u-asof b { color: var(--text-primary); }
